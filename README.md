@@ -2,6 +2,8 @@
 
 用于构建、存储、更新、审查我创建或使用的各类 WorkBuddy / Agent Skill 的个人仓库。
 
+远程仓库：https://github.com/YuanTian-SJTU/TIna_skills （SSH 推送：`git@github.com:YuanTian-SJTU/TIna_skills.git`，本机需走系统代理 `localhost:15236` 访问 GitHub）
+
 ## 目录结构
 
 ```
